@@ -18,7 +18,7 @@
       { "nome": "BrazilTV", "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/epg.xml" },
       { "nome": "BrazilTV Claro", "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml" }
     ],
-    "avisos": { "A": "Nova versão disponível! Atualize em Configurações › Atualizar app.", "B": "Nova versão disponível! Atualize em Configurações › Atualizar app.", "C": "Nova versão disponível! Atualize em Configurações › Atualizar app." },
+    "avisos": { "A": "Servidores 02 e 03 instáveis. Use o Servidor 01.", "B": "Novo Servidor 02 disponível. Experimente se houver falhas.", "C": "Nova versão disponível! Atualize em Configurações › Atualizar app." },
     "aviso": ""
   }
 }
