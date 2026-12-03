@@ -8,7 +8,7 @@
       { "nome": "Servidor A2", "painel": "A", "dns": "http://clubdns.site" },
       { "nome": "Servidor A3", "painel": "A", "dns": "http://uabckiac.com" },
       { "nome": "Servidor B1", "painel": "B", "dns": "http://ftspl26.com" },
-      { "nome": "Servidor B2", "painel": "B", "dns": "" },
+      { "nome": "Servidor B2", "painel": "B", "dns": "http://pfast27.com" },
       { "nome": "Servidor B3", "painel": "B", "dns": "" },
       { "nome": "Servidor C1", "painel": "C", "dns": "" },
       { "nome": "Servidor C2", "painel": "C", "dns": "" },
