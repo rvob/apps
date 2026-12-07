@@ -4,9 +4,9 @@
   "ndd": "2099-12-31",
   "rtv": {
     "servidores": [
-      { "nome": "Servidor A1", "painel": "A", "dns": "http://kimuca45.xyz" },
-      { "nome": "Servidor A2", "painel": "A", "dns": "http://clubdns.site" },
-      { "nome": "Servidor A3", "painel": "A", "dns": "http://ueropqe.com" },
+      { "nome": "Servidor A1", "painel": "A", "dns": "http://8yca8t.live" },
+      { "nome": "Servidor A2", "painel": "A", "dns": "http://uabckiac.com" },
+      { "nome": "Servidor A3", "painel": "A", "dns": "http://kimuca45.xyz" },
       { "nome": "Servidor B1", "painel": "B", "dns": "http://ftspl26.com" },
       { "nome": "Servidor B2", "painel": "B", "dns": "http://pfast27.com" },
       { "nome": "Servidor B3", "painel": "B", "dns": "" },
@@ -18,7 +18,7 @@
       { "nome": "BrazilTV", "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/epg.xml" },
       { "nome": "BrazilTV Claro", "url": "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/claro.xml" }
     ],
-    "avisos": { "A": "Canais 24h em manutenção. Aguardando atualização.", "B": "Novo Servidor 02 disponível. Experimente se houver falhas.", "C": "" },
+    "avisos": { "A": "Canais 24h em manutenção.", "B": "Novo Servidor 02 disponível.", "C": "" },
     "aviso": ""
   }
 }
